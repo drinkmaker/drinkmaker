@@ -22,3 +22,6 @@
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/drinkmaker)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:info@alexander.khmelnitskiy.ua)
 <a href="https://www.linkedin.com/in/alexander-khmelnitsky/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+
+## Statistics
+[![Alexander Khmelnitskiy profile views](https://u8views.com/api/v1/github/profiles/4379989/views/day-week-month-total-count.svg)](https://u8views.com/github/drinkmaker)
